@@ -265,6 +265,4 @@ curl -X POST http://localhost:3100/llm/text-to-sql \
 - `frontend/test-order-flow.ps1` - Order creation test script
 
 ---
-**Fixed by**: AI Assistant  
-**Date**: December 22, 2025  
-**Status**: ✅ Resolved
+
